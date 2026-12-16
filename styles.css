@@ -1,2 +1,12 @@
 
 /* Your CSS Code here. */
+
+h1 {
+	color: #c32c;
+}
+
+p {
+	font-weight: 900;
+	font-size: large;
+	color: #000000;
+}
